@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #0a0a0a;
+  --foreground: #fafafa;
+  --sidebar-width: 16rem;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+}
+
+/* Section scroll offset so fixed sidebar doesn’t cover headings */
+section[id] {
+  scroll-margin-top: 1.5rem;
+}
+
+/* Subtle focus ring for nav links */
+nav a:focus-visible {
+  @apply outline-none ring-2 ring-emerald-400/80 ring-offset-2 ring-offset-zinc-950;
+}
