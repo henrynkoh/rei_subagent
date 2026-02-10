@@ -1,6 +1,6 @@
 # REI Subagent – AFH Pipeline
 
-Next.js project that implements **master orchestrator + sub-agents** for AFH (Adult Family Home) real estate: search properties (Puyallup & South Seattle, ≤$650k, 3+ bed with conversion potential to 5+ ground-floor beds), estimate remodel, financials, WABO/inspection readiness, marketing to AFH Facebook communities, and long-term lease targeting highest rent.
+Next.js project that implements **master orchestrator + sub-agents** for AFH (Adult Family Home) real estate: search properties (Puyallup, South Hill & nearby ~10 mi, ≤$650k, 3+ bed with conversion potential to 5+ ground-floor beds), estimate remodel, financials, WABO/inspection readiness, marketing to AFH Facebook communities, and long-term lease targeting highest rent.
 
 Aligned with [Monet.Design](https://github.com/monet-design/monet-registry) (Next.js + TypeScript, production-grade UI) and built for **Claude sub-agents** and cloud (e.g. Vercel serverless).
 
@@ -59,7 +59,7 @@ On Vercel, add in `vercel.json` or dashboard:
 
 ## Criteria (current)
 
-- **Areas:** Puyallup, South Seattle
+- **Areas:** Puyallup, South Hill, Sumner, Fife, Pacific, Milton, Edgewood, South Seattle (within ~10 mi of Puyallup)
 - **Max price:** $650,000
 - **Min bedrooms:** 3 (with den/office/bonus/rec or basement conversion potential to 5+ ground-floor)
 - **Target:** 5+ usable bedrooms on ground floor for AFH

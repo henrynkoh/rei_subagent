@@ -8,7 +8,7 @@ Complete reference for the AFH (Adult Family Home) pipeline: master orchestrator
 
 REI Subagent is a Next.js app that runs a **master orchestrator** and **six sub-agents** to:
 
-1. **Screen** listings (Puyallup & South Seattle, ≤$650k, 3+ bed with conversion potential)
+1. **Screen** listings (Puyallup, South Hill & nearby ~10 mi, ≤$650k, 3+ bed with conversion potential)
 2. **Estimate remodel** cost and timeline for 5+ ground-floor AFH use
 3. **Model finances** (NPV, ROI, projected rent)
 4. **Check inspection** path (WABO/DSHS)
@@ -23,7 +23,7 @@ Output: a **daily report** with top properties, summary table, and next steps.
 
 | Setting | Value |
 |--------|--------|
-| Areas | Puyallup, South Seattle (WA) |
+| Areas | Puyallup, South Hill, Sumner, Fife, Pacific, Milton, Edgewood, South Seattle (WA, ~10 mi of Puyallup) |
 | Max price | $650,000 |
 | Min bedrooms | 3 (with den/office/bonus/rec or basement for conversion) |
 | Target | 5+ usable bedrooms on ground floor for AFH |

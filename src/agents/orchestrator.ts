@@ -112,7 +112,7 @@ function buildSummaryMarkdown(reports: PropertyReport[]): string {
   const lines = [
     `# Top AFH Prospects – ${new Date().toLocaleDateString("en-US", { dateStyle: "long" })}`,
     "",
-    `**Criteria:** Puyallup & South Seattle, ≤$650k, 3+ bed + conversion potential to 5+ ground-floor beds.`,
+    `**Criteria:** Puyallup, South Hill & nearby (~10 mi), ≤$650k, 3+ bed + conversion potential to 5+ ground-floor beds.`,
     "",
     "| # | Address | Price | Beds | Remodel est. | Projected rent/mo |",
     "|---|---------|-------|------|--------------|-------------------|",

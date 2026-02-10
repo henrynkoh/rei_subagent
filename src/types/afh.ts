@@ -1,9 +1,19 @@
 /**
  * Shared types for AFH (Adult Family Home) pipeline and sub-agents.
- * Criteria: Puyallup & South Seattle, ≤$650k, 3+ bed + den/office/bonus/rec, conversion to 5+ ground-floor beds.
+ * Criteria: Puyallup & nearby areas within ~10 mi of Puyallup city hall, ≤$650k, 3+ bed + den/office/bonus/rec, conversion to 5+ ground-floor beds.
  */
 
-export const AREAS = ["Puyallup", "South Seattle"] as const;
+/** Areas within ~10 miles of Puyallup city hall, plus South Seattle. */
+export const AREAS = [
+  "Puyallup",
+  "South Hill",
+  "Sumner",
+  "Fife",
+  "Pacific",
+  "Milton",
+  "Edgewood",
+  "South Seattle",
+] as const;
 export const MAX_PRICE = 650_000;
 export const MIN_BEDROOMS = 3;
 export const TARGET_GROUND_FLOOR_BEDS = 5;

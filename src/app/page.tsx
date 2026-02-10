@@ -95,7 +95,7 @@ export default function Home() {
               AFH pipeline: listing → remodel → finance → WABO → market → lease.
             </p>
             <p className="mt-4 text-sm text-zinc-400 max-w-xl">
-              Master orchestrator + six sub-agents. Puyallup & South Seattle, ≤$650k, 3+ bed → 5+ ground-floor AFH-ready. One run, one report.
+              Master orchestrator + six sub-agents. Puyallup, South Hill & nearby (~10 mi), ≤$650k, 3+ bed → 5+ ground-floor AFH-ready. One run, one report.
             </p>
           </div>
         </section>
@@ -165,7 +165,7 @@ export default function Home() {
                 </tr>
               </thead>
               <tbody className="text-zinc-400">
-                <tr className="border-b border-zinc-800"><td className="py-2 px-4">Areas</td><td className="py-2 px-4">Puyallup, South Seattle (WA)</td></tr>
+                <tr className="border-b border-zinc-800"><td className="py-2 px-4">Areas</td><td className="py-2 px-4">Puyallup, South Hill, Sumner, Fife, Pacific, Milton, Edgewood, South Seattle (WA, within ~10 mi of Puyallup)</td></tr>
                 <tr className="border-b border-zinc-800"><td className="py-2 px-4">Max price</td><td className="py-2 px-4">$650,000</td></tr>
                 <tr className="border-b border-zinc-800"><td className="py-2 px-4">Min bedrooms</td><td className="py-2 px-4">3 (with den/office/bonus/rec or basement)</td></tr>
                 <tr><td className="py-2 px-4">Target</td><td className="py-2 px-4">5+ ground-floor beds for AFH</td></tr>
