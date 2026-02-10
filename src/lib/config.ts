@@ -7,4 +7,4 @@ export const GITHUB_URL =
   typeof process.env.NEXT_PUBLIC_GITHUB_URL === "string" &&
   process.env.NEXT_PUBLIC_GITHUB_URL.length > 0
     ? process.env.NEXT_PUBLIC_GITHUB_URL
-    : "https://github.com";
+    : "https://github.com/henrynkoh/rei_subagent";
