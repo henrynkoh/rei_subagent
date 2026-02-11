@@ -16,6 +16,7 @@ export async function POST() {
       status: result.report.status,
       durationMs: result.durationMs,
       topCount: result.report.topProperties.length,
+      report: result.report,
     });
   } catch (e) {
     console.error("Orchestrate error:", e);

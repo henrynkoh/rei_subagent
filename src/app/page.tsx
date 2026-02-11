@@ -57,7 +57,8 @@ export default function Home() {
       const res = await fetch("/api/orchestrate", { method: "POST" });
       const data = await res.json();
       if (!res.ok) throw new Error(data.error || "Run failed");
-      await fetchReport();
+      if (data.report) setReport(data.report);
+      else await fetchReport();
     } catch (e) {
       setError(e instanceof Error ? e.message : "Run failed");
     } finally {
@@ -200,7 +201,9 @@ export default function Home() {
           )}
           {!report && !loading && !error && (
             <div className="rounded-xl border border-zinc-700 bg-zinc-900/50 p-8 text-center text-zinc-400">
-              No report yet. Click &quot;Run pipeline now&quot; to run the orchestrator and sub-agents.
+              <p className="font-medium text-zinc-300">No report yet.</p>
+              <p className="mt-2 text-sm">Click &quot;Run pipeline now&quot; above. The button will show &quot;Running…&quot; for a few seconds, then the report will appear here.</p>
+              <p className="mt-3 text-xs text-zinc-500">If you already ran it and still see this, click &quot;Refresh report&quot; or ensure the app is running (e.g. <code className="bg-zinc-800 px-1 rounded">npm run dev:3002</code>).</p>
             </div>
           )}
           {report && (
@@ -215,7 +218,7 @@ export default function Home() {
               </div>
               <div>
                 <h3 className="text-lg font-medium text-zinc-200 mb-2">Summary</h3>
-                <pre className="whitespace-pre-wrap rounded-lg bg-zinc-900 p-4 text-zinc-300 font-sans text-sm">
+                <pre className="whitespace-pre-wrap rounded-lg bg-zinc-900 p-4 text-zinc-300 font-sans text-sm overflow-x-auto">
                   {report.summaryMarkdown}
                 </pre>
               </div>

@@ -17,7 +17,8 @@ export const MOCK_RAW_LISTINGS: RawListing[] = [
     sqft: 2284,
     description: "Mother-in-law suite with own kitchen, bath, private entrance; previously used as AFH.",
     features: ["mother-in-law suite", "ground floor", "fenced yard", "solar"],
-    link: "#",
+    link: "https://www.nwmls.com/listing/2234567",
+    nwmlsNumber: "2234567",
   },
   {
     id: "2",
@@ -31,7 +32,8 @@ export const MOCK_RAW_LISTINGS: RawListing[] = [
     sqft: 2147,
     description: "Open layout, main floor bedroom, gas fireplace, big kitchen, fenced yard.",
     features: ["main floor bedroom", "open layout", "fenced yard", "Trex deck"],
-    link: "#",
+    link: "https://www.nwmls.com/listing/2234568",
+    nwmlsNumber: "2234568",
   },
   {
     id: "3",
@@ -45,7 +47,8 @@ export const MOCK_RAW_LISTINGS: RawListing[] = [
     sqft: 2356,
     description: "Gas fireplace, cozy vibe, newer build.",
     features: ["gas fireplace", "main level layout"],
-    link: "#",
+    link: "https://www.nwmls.com/listing/2234569",
+    nwmlsNumber: "2234569",
   },
   {
     id: "4",
@@ -59,7 +62,8 @@ export const MOCK_RAW_LISTINGS: RawListing[] = [
     sqft: 2100,
     description: "Bonus room, daylight basement potential.",
     features: ["bonus room", "daylight basement", "flex room"],
-    link: "#",
+    link: "https://www.nwmls.com/listing/2234570",
+    nwmlsNumber: "2234570",
   },
   {
     id: "5",
@@ -73,6 +77,7 @@ export const MOCK_RAW_LISTINGS: RawListing[] = [
     sqft: 1950,
     description: "Open concept, flex space on main, basement potential.",
     features: ["open concept", "flex space", "basement potential"],
-    link: "#",
+    link: "https://www.nwmls.com/listing/2234571",
+    nwmlsNumber: "2234571",
   },
 ];

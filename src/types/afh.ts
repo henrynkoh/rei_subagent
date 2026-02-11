@@ -32,6 +32,8 @@ export interface RawListing {
   features?: string[]; // e.g. "den", "office", "bonus room", "basement", "rec room"
   link?: string;
   imageUrl?: string;
+  /** NWMLS listing number (Northwest MLS). */
+  nwmlsNumber?: string;
 }
 
 export interface Property extends RawListing {

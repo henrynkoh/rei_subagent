@@ -108,21 +108,31 @@ export async function runOrchestrator(options?: {
   };
 }
 
+/** Build a search URL for this property so the link shows results for this address (not NWMLS default search). */
+function propertySearchUrl(property: { address: string; city: string; state: string }): string {
+  const q = encodeURIComponent(`${property.address}, ${property.city}, ${property.state} real estate`);
+  return `https://www.google.com/search?q=${q}`;
+}
+
 function buildSummaryMarkdown(reports: PropertyReport[]): string {
   const lines = [
     `# Top AFH Prospects – ${new Date().toLocaleDateString("en-US", { dateStyle: "long" })}`,
     "",
     `**Criteria:** Puyallup, South Hill & nearby (~10 mi), ≤$650k, 3+ bed + conversion potential to 5+ ground-floor beds.`,
     "",
-    "| # | Address | Price | Beds | Remodel est. | Projected rent/mo |",
-    "|---|---------|-------|------|--------------|-------------------|",
+    "| # | Address | Price | Beds | Remodel est. | Projected rent/mo | NWMLS # | Link |",
+    "|---|---------|-------|------|--------------|-------------------|---------|------|",
   ];
   reports.forEach((r, i) => {
     const price = r.property.price.toLocaleString();
     const remodel = r.remodel ? `$${r.remodel.costMin.toLocaleString()}–$${r.remodel.costMax.toLocaleString()}` : "—";
     const rent = r.financial ? `$${r.financial.projectedMonthlyRentMin.toLocaleString()}–$${r.financial.projectedMonthlyRentMax.toLocaleString()}` : "—";
-    lines.push(`| ${i + 1 } | ${r.property.address}, ${r.property.city} | $${price} | ${r.property.bedrooms} | ${remodel} | ${rent} |`);
+    const nwmls = r.property.nwmlsNumber ?? "—";
+    const searchUrl = propertySearchUrl(r.property);
+    const url = `[Search](${searchUrl})`;
+    lines.push(`| ${i + 1} | ${r.property.address}, ${r.property.city} | $${price} | ${r.property.bedrooms} | ${remodel} | ${rent} | ${nwmls} | ${url} |`);
   });
+  lines.push("", "**Link:** Opens a search for that property’s address (use when real NWMLS listing URLs are not yet connected).");
   lines.push("", "**Next:** Approach, inspect, market to AFH groups, negotiate long-term lease for highest rent.");
   return lines.join("\n");
 }
